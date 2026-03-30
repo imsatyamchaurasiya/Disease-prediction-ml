@@ -1,0 +1,501 @@
+Age,Gender,BP_Percentage,Hemoglobin,Sugar_Level,Cholesterol,BMI,Smoking,Alcohol,Symptoms,Disease
+21,Female,154,14.2,105,188,27.5,Yes,No,headache|blurred vision,Hypertension
+21,Male,134,12.8,177,232,25.9,No,Yes,fatigue|high sugar,Diabetes
+57,Female,134,11.5,90,201,23.9,No,Yes,acidity|stomach pain,Gastritis
+68,Female,102,7.3,86,164,29.9,No,Yes,fatigue|pale skin,Anemia
+54,Male,112,11.9,114,185,26.8,No,Yes,acidity|stomach pain,Gastritis
+22,Male,158,14.6,139,185,30.1,No,No,headache|blurred vision,Hypertension
+60,Female,121,11.6,100,172,21.7,Yes,Yes,acidity|stomach pain,Gastritis
+30,Female,108,8.9,104,199,25.8,No,Yes,fatigue|pale skin,Anemia
+22,Female,108,7.6,105,144,31.2,No,Yes,fatigue|pale skin,Anemia
+45,Female,118,11.7,99,158,25.9,No,No,acidity|stomach pain,Gastritis
+43,Male,106,10.3,88,171,18.7,Yes,Yes,fever|chills,Malaria
+70,Female,144,13.1,158,244,31.9,No,Yes,chest pain|breathlessness,Heart Disease
+63,Female,161,12.9,139,187,20.2,Yes,No,headache|blurred vision,Hypertension
+52,Male,180,14.5,175,239,25.1,Yes,Yes,chest pain|breathlessness,Heart Disease
+68,Male,120,12.8,114,189,30.9,No,No,fever|body pain,Dengue
+27,Female,135,11.7,189,203,25.9,Yes,Yes,fatigue|high sugar,Diabetes
+24,Male,131,13.8,98,180,20.3,No,Yes,acidity|stomach pain,Gastritis
+65,Female,121,8.1,105,181,30.6,No,Yes,fatigue|pale skin,Anemia
+34,Male,100,8.7,101,177,26.2,Yes,Yes,fatigue|pale skin,Anemia
+34,Male,141,12.5,154,204,21.9,No,Yes,fatigue|high sugar,Diabetes
+66,Female,170,13.2,135,271,19.3,No,No,chest pain|breathlessness,Heart Disease
+46,Female,111,13.0,83,181,19.4,No,No,fever|chills,Malaria
+35,Male,174,12.4,102,208,20.6,No,Yes,headache|blurred vision,Hypertension
+48,Male,174,12.0,93,233,19.3,Yes,Yes,headache|blurred vision,Hypertension
+51,Female,117,12.7,93,165,20.3,Yes,No,fever|chills,Malaria
+70,Female,123,13.9,98,194,31.9,No,Yes,cough|breathlessness,Asthma
+38,Male,118,8.6,83,187,28.5,Yes,Yes,fatigue|pale skin,Anemia
+52,Male,140,11.2,93,182,20.6,Yes,Yes,acidity|stomach pain,Gastritis
+27,Male,109,11.9,117,142,23.9,No,No,fever|chills,Malaria
+62,Female,108,7.4,95,165,27.0,No,No,fatigue|pale skin,Anemia
+20,Female,176,12.2,129,186,21.0,No,Yes,headache|blurred vision,Hypertension
+24,Male,99,11.3,103,150,25.6,No,Yes,fever|body pain,Dengue
+62,Male,118,13.7,88,157,28.4,Yes,No,cough|breathlessness,Asthma
+58,Male,116,12.9,101,193,21.7,No,No,cough|breathlessness,Asthma
+25,Female,122,12.0,185,200,19.8,No,Yes,fatigue|high sugar,Diabetes
+55,Female,110,11.2,125,157,30.4,Yes,Yes,acidity|stomach pain,Gastritis
+57,Male,94,10.9,107,142,30.6,Yes,No,fever|body pain,Dengue
+63,Male,111,8.7,86,189,30.2,Yes,Yes,fatigue|pale skin,Anemia
+31,Female,151,14.8,121,267,29.0,No,Yes,chest pain|breathlessness,Heart Disease
+30,Male,137,13.6,104,152,21.1,No,No,cough|breathlessness,Asthma
+70,Male,110,11.6,94,192,22.6,Yes,No,cough|breathlessness,Asthma
+61,Female,100,10.1,114,200,30.3,No,Yes,fever|body pain,Dengue
+22,Male,123,13.2,118,172,22.4,Yes,No,cough|breathlessness,Asthma
+36,Male,100,9.8,107,173,25.5,Yes,No,fatigue|pale skin,Anemia
+24,Female,100,12.5,119,182,28.1,No,No,fever|chills,Malaria
+40,Female,107,10.6,98,148,27.3,No,Yes,fever|chills,Malaria
+45,Male,119,12.3,99,163,26.1,No,No,cough|breathlessness,Asthma
+48,Male,125,13.7,122,200,29.1,Yes,Yes,acidity|stomach pain,Gastritis
+52,Female,136,13.3,85,210,27.4,Yes,Yes,cough|breathlessness,Asthma
+21,Male,170,14.5,135,259,19.0,No,Yes,chest pain|breathlessness,Heart Disease
+51,Female,94,12.1,95,181,30.5,Yes,No,fever|chills,Malaria
+31,Female,117,9.8,83,155,19.7,Yes,No,fatigue|pale skin,Anemia
+68,Female,116,12.7,119,186,24.0,No,Yes,fever|body pain,Dengue
+48,Female,136,11.8,105,190,28.9,No,Yes,acidity|stomach pain,Gastritis
+48,Male,117,12.0,98,167,30.5,Yes,Yes,cough|breathlessness,Asthma
+34,Female,149,12.6,164,265,23.8,No,No,chest pain|breathlessness,Heart Disease
+23,Male,102,12.3,106,197,31.2,Yes,No,fever|chills,Malaria
+20,Female,134,13.6,109,174,31.3,No,Yes,acidity|stomach pain,Gastritis
+34,Female,125,12.2,117,151,27.4,No,Yes,acidity|stomach pain,Gastritis
+28,Male,128,13.0,115,186,19.2,No,Yes,acidity|stomach pain,Gastritis
+31,Male,122,11.6,106,170,22.6,No,No,acidity|stomach pain,Gastritis
+36,Male,90,11.6,110,187,32.0,No,Yes,fever|chills,Malaria
+69,Male,141,12.7,138,240,29.7,Yes,Yes,headache|blurred vision,Hypertension
+50,Male,153,14.1,156,249,28.7,Yes,Yes,chest pain|breathlessness,Heart Disease
+39,Male,141,12.9,157,279,27.5,No,No,chest pain|breathlessness,Heart Disease
+24,Male,122,7.9,86,189,27.6,Yes,Yes,fatigue|pale skin,Anemia
+54,Female,92,11.9,103,172,18.2,No,No,fever|body pain,Dengue
+47,Female,169,12.5,130,225,20.5,No,No,headache|blurred vision,Hypertension
+47,Female,137,13.5,110,165,19.2,No,Yes,acidity|stomach pain,Gastritis
+56,Female,110,13.6,111,181,20.5,Yes,No,acidity|stomach pain,Gastritis
+41,Female,132,11.8,118,206,18.1,Yes,Yes,cough|breathlessness,Asthma
+66,Female,117,7.7,111,188,24.7,No,No,fatigue|pale skin,Anemia
+25,Female,145,11.7,178,244,27.3,No,No,fatigue|high sugar,Diabetes
+47,Female,112,10.8,102,169,21.5,Yes,Yes,fever|body pain,Dengue
+27,Male,96,11.5,92,187,28.1,No,Yes,fever|body pain,Dengue
+38,Male,105,7.0,103,159,25.5,No,Yes,fatigue|pale skin,Anemia
+55,Female,160,13.3,166,255,19.4,Yes,No,fatigue|high sugar,Diabetes
+50,Female,115,11.8,111,153,30.1,Yes,Yes,acidity|stomach pain,Gastritis
+51,Male,110,10.2,116,183,20.1,No,Yes,fever|chills,Malaria
+27,Female,119,8.9,118,190,28.9,No,No,fatigue|pale skin,Anemia
+39,Female,128,11.2,109,189,31.4,Yes,Yes,acidity|stomach pain,Gastritis
+36,Male,107,8.7,90,151,20.2,No,No,fatigue|pale skin,Anemia
+38,Male,119,11.8,104,195,30.0,Yes,Yes,acidity|stomach pain,Gastritis
+70,Male,113,11.7,107,184,20.1,No,Yes,cough|breathlessness,Asthma
+23,Male,159,14.2,140,218,26.0,No,No,headache|blurred vision,Hypertension
+49,Female,165,12.8,134,240,25.6,No,Yes,headache|blurred vision,Hypertension
+47,Female,121,11.7,182,205,27.4,Yes,No,fatigue|high sugar,Diabetes
+68,Male,153,12.3,210,241,21.9,No,No,fatigue|high sugar,Diabetes
+50,Female,161,14.0,116,200,30.0,No,No,headache|blurred vision,Hypertension
+38,Female,111,11.3,125,179,21.5,Yes,No,acidity|stomach pain,Gastritis
+62,Female,123,12.6,202,212,26.7,No,No,fatigue|high sugar,Diabetes
+33,Female,128,11.9,220,259,30.3,No,Yes,fatigue|high sugar,Diabetes
+60,Male,139,11.0,170,235,23.7,Yes,Yes,fatigue|high sugar,Diabetes
+27,Male,139,11.9,121,195,27.9,No,No,acidity|stomach pain,Gastritis
+35,Female,114,11.6,125,174,26.4,Yes,Yes,acidity|stomach pain,Gastritis
+69,Female,139,12.5,101,200,29.5,No,No,cough|breathlessness,Asthma
+29,Female,125,12.0,124,172,28.7,No,No,acidity|stomach pain,Gastritis
+32,Male,102,12.6,116,154,23.8,No,No,fever|body pain,Dengue
+44,Male,120,10.4,111,142,31.5,No,Yes,fever|chills,Malaria
+26,Female,133,12.2,90,159,27.2,Yes,Yes,acidity|stomach pain,Gastritis
+70,Female,129,12.2,111,194,19.1,No,No,acidity|stomach pain,Gastritis
+60,Female,91,10.2,114,179,26.8,No,Yes,fever|body pain,Dengue
+47,Male,180,14.6,138,225,24.2,No,Yes,headache|blurred vision,Hypertension
+40,Male,142,12.3,187,223,21.4,No,Yes,fatigue|high sugar,Diabetes
+31,Male,164,14.0,159,259,25.0,Yes,Yes,chest pain|breathlessness,Heart Disease
+60,Female,118,11.0,119,192,29.3,No,Yes,acidity|stomach pain,Gastritis
+48,Female,159,14.9,127,220,27.7,No,No,headache|blurred vision,Hypertension
+44,Female,107,8.7,86,164,26.0,No,Yes,fatigue|pale skin,Anemia
+37,Male,117,12.3,116,183,31.6,No,No,fever|chills,Malaria
+58,Female,120,8.9,94,152,27.5,Yes,Yes,fatigue|pale skin,Anemia
+39,Female,157,13.2,154,223,19.3,No,No,fatigue|high sugar,Diabetes
+31,Male,115,12.6,88,174,23.1,No,Yes,fever|chills,Malaria
+50,Female,135,12.4,101,157,19.1,Yes,No,cough|breathlessness,Asthma
+25,Female,98,10.4,80,174,23.2,No,No,fever|body pain,Dengue
+26,Male,90,12.7,110,179,25.9,Yes,Yes,fever|body pain,Dengue
+64,Female,113,11.1,116,158,18.5,No,Yes,acidity|stomach pain,Gastritis
+35,Male,169,14.0,114,203,28.4,No,Yes,headache|blurred vision,Hypertension
+61,Male,109,12.8,111,166,21.9,No,Yes,fever|chills,Malaria
+48,Male,113,12.1,113,193,30.6,No,Yes,acidity|stomach pain,Gastritis
+37,Male,120,12.5,87,194,19.3,Yes,Yes,fever|chills,Malaria
+70,Female,128,12.7,181,250,19.0,Yes,Yes,fatigue|high sugar,Diabetes
+41,Male,100,9.6,118,157,20.0,Yes,No,fatigue|pale skin,Anemia
+27,Male,140,14.4,128,242,21.3,No,Yes,chest pain|breathlessness,Heart Disease
+36,Male,166,12.3,128,253,18.9,No,No,chest pain|breathlessness,Heart Disease
+48,Male,142,14.3,129,226,30.1,No,No,headache|blurred vision,Hypertension
+23,Female,147,11.3,201,243,28.0,No,Yes,fatigue|high sugar,Diabetes
+40,Male,148,13.9,94,197,26.2,No,No,headache|blurred vision,Hypertension
+49,Female,135,11.3,86,194,27.2,Yes,No,cough|breathlessness,Asthma
+34,Female,136,12.2,111,179,28.2,No,No,acidity|stomach pain,Gastritis
+62,Female,120,12.1,103,149,24.6,Yes,Yes,fever|body pain,Dengue
+47,Male,163,12.4,137,231,18.8,No,Yes,headache|blurred vision,Hypertension
+42,Female,120,11.8,83,158,22.9,Yes,Yes,fever|chills,Malaria
+34,Male,137,12.1,112,185,28.7,Yes,No,acidity|stomach pain,Gastritis
+58,Female,131,13.1,153,217,22.3,No,No,fatigue|high sugar,Diabetes
+31,Male,124,13.2,201,209,31.6,Yes,Yes,fatigue|high sugar,Diabetes
+46,Female,95,10.9,101,163,22.5,Yes,Yes,fever|chills,Malaria
+30,Male,145,13.3,163,237,23.9,No,No,chest pain|breathlessness,Heart Disease
+33,Male,123,11.8,102,157,27.5,No,No,cough|breathlessness,Asthma
+34,Female,120,11.9,157,213,21.0,Yes,No,fatigue|high sugar,Diabetes
+40,Male,125,12.3,80,197,19.8,Yes,No,cough|breathlessness,Asthma
+45,Male,141,14.8,117,209,30.1,No,No,headache|blurred vision,Hypertension
+38,Male,90,10.5,105,160,31.3,No,No,fever|chills,Malaria
+47,Male,167,13.2,105,217,19.1,No,No,headache|blurred vision,Hypertension
+41,Male,116,7.3,84,180,25.1,No,No,fatigue|pale skin,Anemia
+35,Male,156,12.5,129,232,20.1,Yes,Yes,chest pain|breathlessness,Heart Disease
+49,Female,130,14.0,126,190,22.5,No,Yes,acidity|stomach pain,Gastritis
+24,Female,130,13.4,118,169,26.3,No,Yes,acidity|stomach pain,Gastritis
+49,Female,111,13.5,82,173,19.1,Yes,No,cough|breathlessness,Asthma
+57,Male,139,12.7,118,201,20.6,No,Yes,acidity|stomach pain,Gastritis
+48,Male,125,12.9,193,232,18.5,No,No,fatigue|high sugar,Diabetes
+43,Female,158,13.2,178,244,22.7,Yes,No,chest pain|breathlessness,Heart Disease
+41,Male,164,12.8,125,198,29.9,Yes,No,headache|blurred vision,Hypertension
+57,Male,159,14.1,112,221,23.5,Yes,No,headache|blurred vision,Hypertension
+61,Female,111,12.5,88,184,28.3,Yes,No,fever|chills,Malaria
+21,Female,95,10.6,99,200,31.3,No,Yes,fever|body pain,Dengue
+28,Male,109,9.4,84,194,25.1,Yes,No,fatigue|pale skin,Anemia
+58,Female,150,14.5,129,231,28.8,Yes,No,chest pain|breathlessness,Heart Disease
+46,Female,148,11.9,180,239,28.5,No,Yes,fatigue|high sugar,Diabetes
+39,Female,111,9.8,92,183,31.8,No,No,fatigue|pale skin,Anemia
+52,Female,116,12.4,90,152,19.9,No,Yes,fever|chills,Malaria
+43,Male,137,11.9,123,157,28.7,No,No,acidity|stomach pain,Gastritis
+47,Male,154,13.4,180,272,22.9,Yes,No,chest pain|breathlessness,Heart Disease
+45,Female,144,12.1,180,205,18.4,Yes,No,fatigue|high sugar,Diabetes
+28,Male,170,14.5,138,264,28.6,No,No,chest pain|breathlessness,Heart Disease
+25,Male,133,11.4,182,253,31.2,No,Yes,fatigue|high sugar,Diabetes
+35,Female,111,12.3,87,165,29.1,No,Yes,cough|breathlessness,Asthma
+51,Male,172,12.7,130,216,20.0,No,Yes,headache|blurred vision,Hypertension
+35,Female,111,10.3,91,182,31.6,Yes,Yes,fever|body pain,Dengue
+50,Male,102,10.8,120,163,18.2,Yes,No,fever|chills,Malaria
+66,Male,123,8.0,117,188,18.6,No,Yes,fatigue|pale skin,Anemia
+64,Female,115,11.4,130,201,28.0,No,Yes,acidity|stomach pain,Gastritis
+32,Male,138,11.9,92,152,22.3,No,No,cough|breathlessness,Asthma
+22,Male,121,13.3,98,205,30.1,No,No,cough|breathlessness,Asthma
+43,Female,168,14.9,115,237,22.7,Yes,No,headache|blurred vision,Hypertension
+43,Female,133,11.2,95,177,26.4,Yes,No,acidity|stomach pain,Gastritis
+26,Male,111,10.9,100,158,26.4,No,Yes,fever|body pain,Dengue
+42,Female,133,13.7,92,205,26.6,No,No,acidity|stomach pain,Gastritis
+24,Female,152,13.2,196,251,20.2,Yes,Yes,fatigue|high sugar,Diabetes
+22,Male,117,12.9,94,199,23.1,Yes,Yes,acidity|stomach pain,Gastritis
+43,Female,134,12.7,118,154,25.4,No,No,acidity|stomach pain,Gastritis
+35,Male,133,12.5,81,161,23.4,Yes,No,cough|breathlessness,Asthma
+65,Female,129,13.1,93,168,32.0,Yes,Yes,cough|breathlessness,Asthma
+24,Female,168,14.4,131,225,31.5,No,No,chest pain|breathlessness,Heart Disease
+55,Female,150,14.1,109,225,27.8,Yes,No,headache|blurred vision,Hypertension
+27,Male,107,8.5,88,190,23.1,No,No,fatigue|pale skin,Anemia
+59,Male,159,15.0,124,245,28.1,No,No,chest pain|breathlessness,Heart Disease
+28,Female,144,13.4,131,208,25.2,Yes,Yes,headache|blurred vision,Hypertension
+47,Male,147,12.5,173,253,20.3,No,Yes,chest pain|breathlessness,Heart Disease
+53,Female,98,11.9,85,152,25.7,Yes,No,fever|body pain,Dengue
+52,Male,177,12.5,127,189,26.7,No,Yes,headache|blurred vision,Hypertension
+25,Male,133,12.7,183,249,26.7,Yes,No,fatigue|high sugar,Diabetes
+61,Female,117,13.4,110,201,23.7,No,Yes,cough|breathlessness,Asthma
+30,Female,150,11.6,203,229,26.5,No,No,fatigue|high sugar,Diabetes
+45,Male,106,10.3,103,175,21.4,Yes,No,fever|body pain,Dengue
+35,Male,111,13.8,96,168,30.1,No,Yes,acidity|stomach pain,Gastritis
+40,Female,150,15.0,132,251,24.5,No,No,chest pain|breathlessness,Heart Disease
+25,Female,149,11.6,214,215,22.9,Yes,No,fatigue|high sugar,Diabetes
+58,Female,127,13.5,108,150,24.0,No,No,acidity|stomach pain,Gastritis
+43,Male,91,11.7,105,176,23.1,No,Yes,fever|chills,Malaria
+52,Female,98,13.0,115,192,27.5,Yes,Yes,fever|chills,Malaria
+45,Female,161,14.8,140,215,28.6,Yes,No,headache|blurred vision,Hypertension
+22,Male,141,12.4,167,251,24.4,Yes,No,fatigue|high sugar,Diabetes
+30,Female,113,10.9,119,193,22.7,No,No,fever|body pain,Dengue
+21,Female,131,13.9,111,157,26.2,Yes,No,acidity|stomach pain,Gastritis
+61,Male,128,11.5,83,180,26.8,No,Yes,cough|breathlessness,Asthma
+22,Male,100,7.9,92,168,20.1,Yes,No,fatigue|pale skin,Anemia
+67,Male,126,12.7,98,163,32.0,No,No,acidity|stomach pain,Gastritis
+31,Female,100,11.1,114,174,28.8,No,No,fever|body pain,Dengue
+35,Female,109,9.8,115,154,31.8,No,Yes,fatigue|pale skin,Anemia
+40,Female,127,13.8,112,209,28.1,No,Yes,acidity|stomach pain,Gastritis
+45,Female,99,10.9,89,142,28.0,No,No,fever|chills,Malaria
+67,Female,116,12.6,93,202,31.1,No,Yes,cough|breathlessness,Asthma
+59,Male,143,14.7,105,222,21.2,Yes,Yes,headache|blurred vision,Hypertension
+46,Female,170,14.0,135,186,19.9,Yes,No,headache|blurred vision,Hypertension
+50,Male,120,12.9,108,168,30.7,Yes,Yes,acidity|stomach pain,Gastritis
+31,Female,122,12.2,172,253,24.9,No,Yes,fatigue|high sugar,Diabetes
+39,Male,138,14.0,192,229,25.6,No,Yes,fatigue|high sugar,Diabetes
+37,Male,120,13.2,97,160,27.1,Yes,Yes,acidity|stomach pain,Gastritis
+70,Female,111,10.6,116,188,26.6,No,No,fever|body pain,Dengue
+25,Female,95,11.4,86,148,31.1,Yes,No,fever|body pain,Dengue
+35,Female,120,10.9,97,161,28.1,Yes,No,fever|chills,Malaria
+64,Male,111,11.4,83,147,20.2,No,Yes,fever|body pain,Dengue
+43,Male,140,12.4,94,158,24.4,No,No,cough|breathlessness,Asthma
+68,Male,131,12.8,105,198,29.0,No,No,acidity|stomach pain,Gastritis
+56,Male,175,13.5,93,237,26.0,Yes,Yes,headache|blurred vision,Hypertension
+53,Female,111,12.2,87,153,24.8,No,Yes,fever|body pain,Dengue
+28,Female,128,12.7,119,153,27.4,No,Yes,acidity|stomach pain,Gastritis
+36,Male,108,10.1,93,144,22.8,Yes,Yes,fever|chills,Malaria
+50,Male,166,14.3,108,191,28.7,No,No,headache|blurred vision,Hypertension
+48,Female,92,12.9,104,183,30.2,Yes,No,fever|chills,Malaria
+31,Female,148,14.9,123,226,29.7,Yes,No,headache|blurred vision,Hypertension
+63,Female,122,11.7,124,202,24.4,Yes,No,acidity|stomach pain,Gastritis
+66,Male,125,8.3,82,182,28.7,Yes,Yes,fatigue|pale skin,Anemia
+24,Male,101,8.8,118,168,27.8,Yes,Yes,fatigue|pale skin,Anemia
+45,Female,154,13.3,179,213,28.9,Yes,No,fatigue|high sugar,Diabetes
+66,Female,119,9.0,116,189,22.5,No,Yes,fatigue|pale skin,Anemia
+46,Female,101,9.8,97,175,30.3,Yes,No,fatigue|pale skin,Anemia
+23,Female,135,12.0,114,183,23.8,Yes,No,acidity|stomach pain,Gastritis
+31,Female,117,10.9,95,154,27.9,No,Yes,fever|chills,Malaria
+46,Male,97,10.6,104,156,27.1,No,No,fever|chills,Malaria
+54,Male,157,14.0,93,204,26.4,Yes,Yes,headache|blurred vision,Hypertension
+50,Male,109,7.0,101,198,31.1,Yes,No,fatigue|pale skin,Anemia
+64,Male,129,8.7,105,155,28.9,No,No,fatigue|pale skin,Anemia
+39,Female,106,11.5,103,196,19.4,No,No,fever|body pain,Dengue
+43,Female,101,9.6,106,176,28.4,Yes,No,fatigue|pale skin,Anemia
+38,Male,100,11.1,92,154,29.7,No,No,fever|chills,Malaria
+68,Female,124,13.2,111,160,22.9,Yes,No,cough|breathlessness,Asthma
+54,Male,142,14.5,153,273,31.2,Yes,Yes,chest pain|breathlessness,Heart Disease
+28,Male,112,10.0,84,149,25.1,No,Yes,fever|chills,Malaria
+62,Female,110,12.7,91,184,18.2,No,No,acidity|stomach pain,Gastritis
+52,Female,126,11.3,172,258,20.1,Yes,No,fatigue|high sugar,Diabetes
+37,Female,101,11.4,85,165,21.4,Yes,No,fever|body pain,Dengue
+61,Male,165,13.1,95,204,24.7,Yes,Yes,headache|blurred vision,Hypertension
+51,Female,161,14.9,131,216,31.6,Yes,Yes,headache|blurred vision,Hypertension
+64,Female,101,7.2,97,199,31.0,Yes,Yes,fatigue|pale skin,Anemia
+21,Male,94,12.5,117,188,29.5,Yes,No,fever|body pain,Dengue
+56,Male,164,14.7,156,263,22.6,Yes,Yes,chest pain|breathlessness,Heart Disease
+23,Male,97,10.2,107,193,26.5,No,No,fever|body pain,Dengue
+60,Female,151,12.1,207,214,31.2,No,Yes,fatigue|high sugar,Diabetes
+25,Female,112,10.2,95,144,20.2,Yes,No,fever|chills,Malaria
+43,Male,90,10.9,85,200,23.0,No,Yes,fever|body pain,Dengue
+25,Male,168,13.7,147,255,23.7,Yes,Yes,chest pain|breathlessness,Heart Disease
+55,Male,109,11.0,118,190,23.4,No,No,fever|body pain,Dengue
+69,Male,118,11.7,115,155,20.4,No,Yes,fever|chills,Malaria
+37,Female,171,12.2,137,229,24.1,No,No,chest pain|breathlessness,Heart Disease
+70,Male,118,11.7,113,210,26.8,Yes,No,acidity|stomach pain,Gastritis
+28,Female,165,14.5,90,201,23.3,No,No,headache|blurred vision,Hypertension
+47,Male,100,12.8,99,178,20.8,No,Yes,fever|body pain,Dengue
+40,Female,105,12.3,120,176,22.6,No,No,fever|chills,Malaria
+27,Male,107,12.0,117,151,25.7,No,Yes,fever|body pain,Dengue
+38,Male,131,11.4,116,181,22.2,No,Yes,acidity|stomach pain,Gastritis
+70,Female,104,11.4,84,178,23.6,No,Yes,fever|chills,Malaria
+64,Male,114,12.0,86,155,23.0,Yes,No,fever|body pain,Dengue
+70,Female,90,10.8,86,146,25.1,Yes,No,fever|body pain,Dengue
+45,Female,112,10.5,117,172,32.0,No,Yes,fever|body pain,Dengue
+46,Male,136,13.2,87,210,22.9,No,No,cough|breathlessness,Asthma
+53,Female,115,8.3,102,146,27.8,No,Yes,fatigue|pale skin,Anemia
+22,Male,137,12.9,81,171,27.5,Yes,Yes,cough|breathlessness,Asthma
+55,Male,175,14.9,141,247,21.2,No,Yes,chest pain|breathlessness,Heart Disease
+60,Female,141,13.8,145,267,20.8,No,No,chest pain|breathlessness,Heart Disease
+65,Male,137,13.1,176,248,29.1,Yes,Yes,fatigue|high sugar,Diabetes
+40,Male,93,12.0,109,156,24.9,No,No,fever|body pain,Dengue
+57,Male,101,11.4,102,194,20.4,No,Yes,fever|chills,Malaria
+40,Male,159,12.5,135,227,27.7,No,No,chest pain|breathlessness,Heart Disease
+56,Female,151,13.9,147,251,27.7,Yes,Yes,chest pain|breathlessness,Heart Disease
+38,Male,120,12.4,101,203,18.8,No,Yes,acidity|stomach pain,Gastritis
+28,Male,140,12.5,114,185,24.9,No,No,acidity|stomach pain,Gastritis
+51,Male,128,13.4,95,151,21.1,Yes,No,acidity|stomach pain,Gastritis
+54,Female,124,8.7,90,169,28.8,No,Yes,fatigue|pale skin,Anemia
+37,Female,142,14.2,124,228,25.6,No,Yes,headache|blurred vision,Hypertension
+39,Male,108,9.6,108,162,19.2,Yes,Yes,fatigue|pale skin,Anemia
+67,Female,120,7.5,119,167,19.9,Yes,Yes,fatigue|pale skin,Anemia
+56,Female,137,12.6,218,238,22.5,No,No,fatigue|high sugar,Diabetes
+52,Male,140,13.4,88,198,30.9,No,Yes,cough|breathlessness,Asthma
+35,Male,160,12.7,165,273,29.8,No,No,chest pain|breathlessness,Heart Disease
+56,Female,166,13.4,160,244,26.9,Yes,No,chest pain|breathlessness,Heart Disease
+64,Female,140,12.0,109,181,18.0,Yes,No,cough|breathlessness,Asthma
+24,Female,120,12.5,93,167,24.9,No,No,fever|body pain,Dengue
+55,Male,117,12.4,116,171,30.5,Yes,Yes,fever|body pain,Dengue
+60,Female,147,14.6,91,239,24.2,Yes,No,headache|blurred vision,Hypertension
+64,Male,105,9.8,99,195,21.8,No,No,fatigue|pale skin,Anemia
+43,Male,165,12.9,93,220,27.8,Yes,No,headache|blurred vision,Hypertension
+65,Male,153,12.2,90,210,26.3,No,Yes,headache|blurred vision,Hypertension
+64,Female,147,11.4,165,244,19.0,No,Yes,fatigue|high sugar,Diabetes
+26,Female,159,13.1,113,188,29.4,Yes,Yes,headache|blurred vision,Hypertension
+53,Male,150,13.1,129,208,21.0,Yes,No,headache|blurred vision,Hypertension
+33,Male,114,11.4,96,198,28.2,No,No,acidity|stomach pain,Gastritis
+70,Male,98,10.3,95,181,25.7,No,Yes,fever|body pain,Dengue
+33,Male,119,11.2,105,191,30.6,Yes,No,cough|breathlessness,Asthma
+27,Male,110,10.2,111,178,30.4,Yes,No,fever|chills,Malaria
+28,Female,103,11.6,116,163,20.4,No,Yes,fever|body pain,Dengue
+57,Male,136,11.1,151,213,18.8,No,No,fatigue|high sugar,Diabetes
+47,Female,110,11.6,85,174,20.1,Yes,No,fever|chills,Malaria
+52,Male,174,13.2,99,200,26.9,Yes,No,headache|blurred vision,Hypertension
+66,Male,97,12.8,83,145,19.6,Yes,No,fever|chills,Malaria
+27,Male,148,12.0,165,264,24.9,No,No,chest pain|breathlessness,Heart Disease
+43,Male,157,14.7,167,266,28.8,Yes,No,chest pain|breathlessness,Heart Disease
+37,Male,112,11.9,96,176,24.9,No,Yes,fever|chills,Malaria
+56,Male,115,13.3,113,166,30.5,Yes,Yes,acidity|stomach pain,Gastritis
+22,Male,122,12.1,181,230,30.9,Yes,Yes,fatigue|high sugar,Diabetes
+34,Female,103,12.2,95,198,21.8,Yes,No,fever|chills,Malaria
+52,Male,154,13.5,101,231,18.6,No,Yes,headache|blurred vision,Hypertension
+38,Female,112,12.4,110,185,23.2,No,No,acidity|stomach pain,Gastritis
+49,Female,115,9.3,117,189,28.3,Yes,Yes,fatigue|pale skin,Anemia
+46,Male,154,12.9,179,222,27.7,Yes,No,fatigue|high sugar,Diabetes
+68,Female,126,12.6,189,213,21.3,No,Yes,fatigue|high sugar,Diabetes
+65,Female,142,12.7,125,278,29.8,No,No,chest pain|breathlessness,Heart Disease
+67,Male,113,11.4,127,182,29.5,Yes,Yes,acidity|stomach pain,Gastritis
+62,Male,99,12.6,95,156,31.0,No,No,fever|chills,Malaria
+48,Female,92,10.6,94,200,28.9,Yes,Yes,fever|body pain,Dengue
+30,Female,160,12.4,119,206,23.0,Yes,No,headache|blurred vision,Hypertension
+49,Female,112,13.4,87,160,22.3,Yes,Yes,cough|breathlessness,Asthma
+29,Male,120,11.2,95,162,18.7,No,No,fever|body pain,Dengue
+21,Female,168,14.2,174,255,21.5,No,Yes,chest pain|breathlessness,Heart Disease
+27,Male,154,12.6,123,228,23.6,Yes,No,chest pain|breathlessness,Heart Disease
+21,Male,168,12.4,102,231,30.7,No,Yes,headache|blurred vision,Hypertension
+49,Male,156,13.5,171,227,23.5,Yes,No,fatigue|high sugar,Diabetes
+31,Female,119,10.8,93,151,24.2,Yes,Yes,fever|chills,Malaria
+61,Female,113,8.7,111,196,18.9,No,No,fatigue|pale skin,Anemia
+46,Male,173,13.9,161,235,29.2,Yes,No,chest pain|breathlessness,Heart Disease
+50,Female,119,11.5,102,176,23.4,Yes,Yes,fever|body pain,Dengue
+58,Male,118,12.3,81,191,18.8,No,No,fever|body pain,Dengue
+30,Male,121,7.8,95,155,29.4,Yes,Yes,fatigue|pale skin,Anemia
+42,Male,97,11.0,91,177,28.3,No,Yes,fever|chills,Malaria
+56,Male,120,12.5,116,152,29.3,No,No,fever|body pain,Dengue
+51,Male,143,13.8,125,234,18.3,No,Yes,chest pain|breathlessness,Heart Disease
+59,Male,100,10.5,88,185,29.2,No,Yes,fever|body pain,Dengue
+29,Male,153,12.1,164,255,19.0,No,Yes,fatigue|high sugar,Diabetes
+39,Female,95,12.8,88,186,29.1,No,No,fever|body pain,Dengue
+65,Female,177,12.5,134,272,22.3,No,Yes,chest pain|breathlessness,Heart Disease
+66,Male,176,14.6,180,245,28.8,Yes,Yes,chest pain|breathlessness,Heart Disease
+59,Male,108,12.8,120,146,20.0,Yes,Yes,fever|body pain,Dengue
+40,Male,118,12.5,120,145,27.4,No,No,fever|body pain,Dengue
+36,Male,124,11.8,181,222,19.5,Yes,Yes,fatigue|high sugar,Diabetes
+48,Female,118,11.5,90,166,23.3,No,Yes,fever|chills,Malaria
+70,Male,124,13.4,100,154,18.5,Yes,No,acidity|stomach pain,Gastritis
+26,Male,115,12.1,101,206,28.2,Yes,No,cough|breathlessness,Asthma
+65,Male,140,11.5,117,191,30.5,Yes,Yes,acidity|stomach pain,Gastritis
+41,Male,166,13.7,102,224,31.0,No,No,headache|blurred vision,Hypertension
+35,Male,122,12.6,83,186,24.9,Yes,No,cough|breathlessness,Asthma
+47,Male,160,12.4,187,238,19.4,Yes,Yes,fatigue|high sugar,Diabetes
+25,Female,119,12.2,87,200,24.8,No,Yes,cough|breathlessness,Asthma
+31,Female,101,11.3,104,151,21.7,No,No,fever|chills,Malaria
+37,Male,124,9.0,89,184,19.2,No,No,fatigue|pale skin,Anemia
+55,Male,126,8.3,104,173,25.5,No,Yes,fatigue|pale skin,Anemia
+39,Male,138,13.1,115,204,25.0,Yes,Yes,acidity|stomach pain,Gastritis
+31,Male,135,11.4,103,162,23.9,No,Yes,acidity|stomach pain,Gastritis
+58,Female,144,13.2,140,225,23.6,No,No,chest pain|breathlessness,Heart Disease
+20,Female,123,11.4,97,159,26.2,Yes,Yes,acidity|stomach pain,Gastritis
+70,Female,162,13.2,124,236,23.4,No,No,headache|blurred vision,Hypertension
+31,Female,129,12.8,201,239,27.7,Yes,No,fatigue|high sugar,Diabetes
+64,Male,113,12.8,83,170,30.6,Yes,No,fever|body pain,Dengue
+39,Female,137,13.1,111,194,31.6,Yes,Yes,cough|breathlessness,Asthma
+67,Female,118,12.3,100,196,27.0,Yes,No,cough|breathlessness,Asthma
+46,Female,127,9.5,113,163,25.2,Yes,Yes,fatigue|pale skin,Anemia
+65,Female,134,12.6,88,204,26.0,Yes,Yes,cough|breathlessness,Asthma
+23,Male,114,9.8,82,143,27.9,No,No,fatigue|pale skin,Anemia
+52,Female,139,13.0,130,157,21.4,No,No,acidity|stomach pain,Gastritis
+50,Female,150,14.7,142,273,28.5,Yes,No,chest pain|breathlessness,Heart Disease
+44,Male,156,13.9,170,249,30.0,Yes,Yes,fatigue|high sugar,Diabetes
+61,Female,110,13.3,112,205,28.7,Yes,No,cough|breathlessness,Asthma
+61,Male,140,12.8,158,234,29.3,No,No,chest pain|breathlessness,Heart Disease
+44,Female,98,11.4,109,153,27.5,No,Yes,fever|chills,Malaria
+52,Female,139,11.3,186,243,18.9,No,No,fatigue|high sugar,Diabetes
+36,Female,114,13.3,92,183,30.6,No,No,cough|breathlessness,Asthma
+66,Male,171,12.8,161,238,23.9,No,Yes,chest pain|breathlessness,Heart Disease
+41,Male,120,8.4,114,190,31.2,No,No,fatigue|pale skin,Anemia
+62,Male,146,12.4,138,250,21.6,Yes,No,chest pain|breathlessness,Heart Disease
+34,Female,159,14.4,104,206,22.6,No,No,headache|blurred vision,Hypertension
+27,Female,137,12.8,93,190,31.2,Yes,No,acidity|stomach pain,Gastritis
+52,Male,116,8.2,104,159,30.2,Yes,Yes,fatigue|pale skin,Anemia
+41,Female,128,10.0,116,198,20.0,Yes,Yes,fatigue|pale skin,Anemia
+41,Male,130,11.0,110,153,21.8,Yes,Yes,acidity|stomach pain,Gastritis
+70,Male,129,12.9,98,177,23.6,No,No,acidity|stomach pain,Gastritis
+22,Male,120,12.0,197,257,29.7,Yes,Yes,fatigue|high sugar,Diabetes
+60,Male,142,11.4,178,219,23.4,No,Yes,fatigue|high sugar,Diabetes
+22,Female,169,13.6,108,226,25.3,No,Yes,headache|blurred vision,Hypertension
+51,Female,95,12.7,92,200,29.4,Yes,Yes,fever|body pain,Dengue
+66,Male,123,8.8,93,141,20.4,No,Yes,fatigue|pale skin,Anemia
+60,Female,109,11.8,114,143,18.7,Yes,Yes,fever|chills,Malaria
+64,Male,148,11.4,203,224,21.5,Yes,Yes,fatigue|high sugar,Diabetes
+39,Female,153,12.9,162,217,27.8,No,Yes,fatigue|high sugar,Diabetes
+38,Male,146,12.6,140,211,20.8,No,Yes,headache|blurred vision,Hypertension
+65,Female,95,11.6,98,142,30.7,No,No,fever|body pain,Dengue
+20,Male,129,9.5,85,147,27.4,Yes,Yes,fatigue|pale skin,Anemia
+66,Male,154,15.0,106,209,22.1,No,Yes,headache|blurred vision,Hypertension
+31,Male,163,14.0,108,231,24.0,Yes,Yes,headache|blurred vision,Hypertension
+20,Male,141,13.7,171,222,31.4,No,Yes,fatigue|high sugar,Diabetes
+41,Male,102,12.9,87,165,21.8,No,No,fever|body pain,Dengue
+61,Male,94,12.2,87,184,31.7,Yes,Yes,fever|chills,Malaria
+57,Female,111,10.5,116,168,23.3,No,Yes,fever|chills,Malaria
+50,Female,166,12.1,127,248,21.7,No,Yes,chest pain|breathlessness,Heart Disease
+62,Female,116,9.1,113,184,19.3,Yes,No,fatigue|pale skin,Anemia
+62,Female,116,11.7,89,192,31.8,Yes,Yes,fever|body pain,Dengue
+52,Female,171,12.5,174,275,28.5,No,Yes,chest pain|breathlessness,Heart Disease
+37,Male,97,11.9,112,175,23.6,Yes,Yes,fever|body pain,Dengue
+48,Female,137,12.3,95,181,19.7,No,Yes,acidity|stomach pain,Gastritis
+45,Female,175,12.0,92,215,19.3,No,Yes,headache|blurred vision,Hypertension
+41,Female,136,13.5,93,164,22.6,No,No,acidity|stomach pain,Gastritis
+27,Male,110,12.1,104,171,26.9,No,No,acidity|stomach pain,Gastritis
+22,Male,148,14.2,121,232,28.1,Yes,No,headache|blurred vision,Hypertension
+32,Male,106,9.5,105,169,20.7,No,Yes,fatigue|pale skin,Anemia
+22,Male,104,11.8,108,182,25.1,No,Yes,fever|chills,Malaria
+55,Female,152,13.8,211,249,20.5,Yes,Yes,fatigue|high sugar,Diabetes
+44,Female,164,14.9,122,206,30.8,Yes,No,headache|blurred vision,Hypertension
+41,Female,115,10.4,108,148,26.4,No,No,fever|chills,Malaria
+32,Male,122,9.1,119,158,30.9,Yes,Yes,fatigue|pale skin,Anemia
+65,Male,107,11.7,102,170,31.2,No,No,fever|body pain,Dengue
+20,Male,102,10.2,81,149,18.8,No,Yes,fever|chills,Malaria
+63,Female,136,13.1,89,153,22.1,Yes,No,cough|breathlessness,Asthma
+26,Male,122,12.5,125,165,29.2,No,Yes,acidity|stomach pain,Gastritis
+44,Female,120,10.2,100,175,28.4,Yes,No,fever|chills,Malaria
+60,Female,117,8.8,117,187,28.9,Yes,No,fatigue|pale skin,Anemia
+31,Male,140,13.2,101,161,19.7,Yes,No,acidity|stomach pain,Gastritis
+55,Female,115,13.5,88,187,18.1,No,Yes,cough|breathlessness,Asthma
+29,Female,160,13.5,156,239,22.2,No,Yes,fatigue|high sugar,Diabetes
+53,Male,106,12.4,91,144,20.2,No,Yes,fever|body pain,Dengue
+34,Male,100,10.9,101,163,31.3,No,Yes,fever|body pain,Dengue
+62,Female,155,13.9,118,237,30.9,Yes,Yes,headache|blurred vision,Hypertension
+44,Male,98,12.2,104,174,18.3,No,No,fever|body pain,Dengue
+22,Female,120,11.2,102,182,19.3,Yes,Yes,acidity|stomach pain,Gastritis
+62,Male,126,7.6,107,146,29.6,No,Yes,fatigue|pale skin,Anemia
+21,Female,161,12.3,165,222,18.8,No,Yes,chest pain|breathlessness,Heart Disease
+36,Female,114,8.2,104,180,22.4,No,Yes,fatigue|pale skin,Anemia
+61,Male,124,13.8,155,222,19.5,No,Yes,fatigue|high sugar,Diabetes
+68,Female,122,13.0,104,202,24.6,Yes,Yes,cough|breathlessness,Asthma
+70,Female,94,12.0,120,159,30.8,No,Yes,fever|chills,Malaria
+27,Male,176,13.2,120,258,25.7,Yes,No,chest pain|breathlessness,Heart Disease
+67,Female,113,8.9,93,197,25.2,Yes,Yes,fatigue|pale skin,Anemia
+59,Female,103,9.0,92,151,25.9,Yes,No,fatigue|pale skin,Anemia
+38,Male,146,14.2,106,192,24.8,No,No,headache|blurred vision,Hypertension
+62,Male,158,12.2,126,259,20.7,No,No,chest pain|breathlessness,Heart Disease
+59,Female,94,11.7,117,176,29.3,No,Yes,fever|body pain,Dengue
+40,Male,147,13.5,178,217,19.9,No,No,fatigue|high sugar,Diabetes
+48,Female,125,11.3,109,185,27.0,Yes,No,acidity|stomach pain,Gastritis
+54,Male,180,14.2,136,224,30.5,Yes,No,chest pain|breathlessness,Heart Disease
+22,Female,128,8.4,114,174,28.9,No,No,fatigue|pale skin,Anemia
+69,Female,114,8.5,88,172,23.6,Yes,Yes,fatigue|pale skin,Anemia
+68,Male,150,13.7,148,231,25.9,Yes,No,chest pain|breathlessness,Heart Disease
+22,Male,97,10.8,111,144,21.3,Yes,No,fever|body pain,Dengue
+50,Female,91,11.0,82,181,27.9,No,No,fever|chills,Malaria
+44,Female,177,14.7,143,261,19.1,No,No,chest pain|breathlessness,Heart Disease
+53,Female,126,8.0,102,195,29.1,Yes,Yes,fatigue|pale skin,Anemia
+30,Male,126,11.8,94,191,20.1,Yes,No,acidity|stomach pain,Gastritis
+62,Male,161,12.3,116,226,27.5,No,Yes,headache|blurred vision,Hypertension
+61,Female,155,12.4,121,222,26.3,Yes,Yes,chest pain|breathlessness,Heart Disease
+23,Male,151,14.9,136,253,26.4,Yes,No,chest pain|breathlessness,Heart Disease
+33,Female,170,13.4,128,235,21.1,No,Yes,headache|blurred vision,Hypertension
+59,Female,161,13.4,130,279,26.3,Yes,No,chest pain|breathlessness,Heart Disease
+28,Male,96,12.6,81,173,25.1,No,Yes,fever|chills,Malaria
+31,Female,178,14.6,129,182,25.4,Yes,Yes,headache|blurred vision,Hypertension
+62,Male,127,11.0,128,202,31.1,No,No,acidity|stomach pain,Gastritis
+22,Female,120,11.4,94,191,28.8,No,Yes,fever|body pain,Dengue
+28,Female,114,12.7,110,154,19.2,No,No,fever|chills,Malaria
+20,Male,116,8.6,116,147,23.3,Yes,No,fatigue|pale skin,Anemia
+43,Male,103,11.8,89,181,21.7,No,No,fever|chills,Malaria
+63,Female,123,13.4,93,185,24.8,No,No,cough|breathlessness,Asthma
+39,Female,133,13.6,105,158,27.2,Yes,No,cough|breathlessness,Asthma
+26,Male,165,13.0,152,270,25.7,Yes,Yes,chest pain|breathlessness,Heart Disease
+60,Male,116,11.4,85,149,26.4,Yes,Yes,fever|chills,Malaria
+34,Female,129,13.2,85,152,31.0,No,No,cough|breathlessness,Asthma
+69,Male,148,11.6,213,200,27.2,No,Yes,fatigue|high sugar,Diabetes
+70,Male,122,11.7,171,223,18.0,Yes,Yes,fatigue|high sugar,Diabetes
+69,Female,131,12.2,102,175,20.8,Yes,Yes,cough|breathlessness,Asthma
+55,Female,175,13.7,136,238,22.9,No,Yes,headache|blurred vision,Hypertension
+49,Female,100,7.5,116,156,25.1,Yes,No,fatigue|pale skin,Anemia
+27,Female,116,11.7,114,190,27.7,No,No,fever|body pain,Dengue
+68,Female,121,9.7,109,169,30.1,No,Yes,fatigue|pale skin,Anemia
+24,Female,135,13.0,120,164,21.2,No,No,cough|breathlessness,Asthma
+53,Male,97,10.3,96,158,27.4,No,Yes,fever|body pain,Dengue
+50,Female,153,13.7,142,277,20.6,Yes,No,chest pain|breathlessness,Heart Disease
+35,Male,106,7.6,96,154,21.5,No,Yes,fatigue|pale skin,Anemia
+27,Male,171,12.0,133,219,30.0,Yes,No,headache|blurred vision,Hypertension
+59,Female,118,12.7,111,196,30.2,No,Yes,fever|body pain,Dengue
+45,Male,114,12.6,116,153,23.9,Yes,No,cough|breathlessness,Asthma
+63,Male,93,11.6,109,184,22.4,Yes,Yes,fever|chills,Malaria
+44,Male,111,9.6,100,179,20.6,No,Yes,fatigue|pale skin,Anemia
+50,Female,115,12.3,103,181,23.9,No,No,cough|breathlessness,Asthma
+37,Female,108,12.9,91,148,27.6,Yes,No,fever|chills,Malaria
+55,Female,106,9.4,104,149,28.3,No,Yes,fatigue|pale skin,Anemia
